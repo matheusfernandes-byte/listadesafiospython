@@ -9,7 +9,7 @@ vb = input("Mede um número para calcular o valor absoluto: ")
 
 vb = float(vb)
 
-for i in range(5,0, -1):
+for i in range(3,0, -1):
         time.sleep(1)
         os.system('cls')
         print(f'calculando...{i}')

@@ -1,4 +1,6 @@
 import os
+import time
+
 
 os.system('cls')
 
@@ -20,3 +22,14 @@ else:
     print("Número 2 e maior que o primeiro")
 
 print(30*"=", "Fim da verificação", 30*"=")
+
+os.system("cls")
+
+num1 = float(input("Diga um número para a comparação: "))
+num2 = float(input("Diga um novo número para a comparação: "))
+
+#operador ternario
+
+result = "num1 e maior"  if num1 > num2 else  "num1 e menor"
+
+print(result)
